@@ -26,7 +26,7 @@ Bây giờ bạn có thể mở lại app GõKey và sử dụng bình thường
 
 ## Trường hợp lỗi do Secure Keyboard Input được bật 
 
-Trong trường hợp chúng ta đã cấp quyền Accessibility nhưng vẫn không gõ được tiếng Việt, thì nhiều khả năng là do Secure Keyboard Input mode đang được kích hoạt. Đây là chế độ bảo mật của macOS, có nhiệm vụ ngăn chặn các ứng dụng đang chạy listen các sự kiện phím khi người dùng đang nhập nội dung nhạy cảm (ví dụ như password), tuy nhiên chức năng nhận diện nhiều khi không hoạt động chính xác, chi tiết có thể xem tại #9.
+Trong trường hợp chúng ta đã cấp quyền Accessibility nhưng vẫn không gõ được tiếng Việt, thì nhiều khả năng là do Secure Keyboard Input mode đang được kích hoạt. Đây là chế độ bảo mật của macOS, có nhiệm vụ ngăn chặn các ứng dụng đang chạy listen các sự kiện phím khi người dùng đang nhập nội dung nhạy cảm (ví dụ như password), tuy nhiên chức năng nhận diện nhiều khi không hoạt động chính xác, chi tiết có thể xem tại [Issue #9](https://github.com/huytd/goxkey/issues/9).
 
 Để nhận biết khi nào Secure Keyboard Input đang bật, chúng ta có thể chạy lệnh sau trên terminal:
 
