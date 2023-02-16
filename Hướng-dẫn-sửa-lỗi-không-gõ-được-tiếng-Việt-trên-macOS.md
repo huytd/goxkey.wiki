@@ -1,8 +1,8 @@
-Trên macOS, hầu hết các bộ gõ sẽ hoạt động theo cơ chế "lắng nghe" (listen) các sự kiện phím được nhấn, nhận diện xem có phải user đang muốn gõ tiếng Việt không, và can thiệp vào các sự kiện đó để gửi phím tiếng Việt mà user mong muốn. Cách hoạt động này dễ xảy ra nhiều trường hợp lỗi từ phía hệ thống khiến cho chúng ta không gõ được tiếng Việt.
+Trên macOS, hầu hết các bộ gõ sẽ hoạt động theo cơ chế "lắng nghe" (listen) các sự kiện phím được nhấn, nhận diện xem có phải user đang muốn gõ tiếng Việt không, và can thiệp vào các sự kiện đó để gửi phím tiếng Việt mà user mong muốn. Cách hoạt động này dễ xảy ra nhiều trường hợp lỗi khiến cho chúng ta không gõ được tiếng Việt.
 
 ## Trường hợp lỗi do chưa cấp quyền Accessibility
 
-Đứng ở góc độ hệ thống, thì mấy cái app kiểu này hoạt động không khác gì mấy con key logger :joy: cho nên cần được người dùng tự tay cấp quyền Accessibility.
+Đứng ở góc độ hệ điều hành, thì mấy cái app kiểu này hoạt động không khác gì mấy con key logger :joy: cho nên cần được người dùng tự tay cấp quyền Accessibility.
 
 Trong một số trường hợp, ví dụ như sau khi update phiên bản mới, mà cụ thể là cập nhật file `Gõ Key.app` trong thư mục `/Applications`, hoặc lúc mới cài đặt GõKey lần đầu, thì sẽ xảy ra hiện tượng bộ gõ không hoạt động, không bắt được phím tắt. Chúng ta cần cấp lại quyền Accessibility cho `Gõ Key.app`. Các bạn có thể làm theo các bước sau đây.
 
