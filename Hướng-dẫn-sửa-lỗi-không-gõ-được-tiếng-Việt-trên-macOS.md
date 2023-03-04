@@ -4,6 +4,8 @@ Trên macOS, hầu hết các bộ gõ sẽ hoạt động theo cơ chế "lắn
 
 Đứng ở góc độ hệ điều hành, thì mấy cái app kiểu này hoạt động không khác gì mấy con key logger :joy: cho nên cần được người dùng tự tay cấp quyền Accessibility.
 
+<img width="461" alt="image" src="https://user-images.githubusercontent.com/613943/222930115-2d088814-39c8-4a3c-a3fd-a70c85f9bf34.png">
+
 Trong một số trường hợp, ví dụ như sau khi update phiên bản mới, mà cụ thể là cập nhật file `Gõ Key.app` trong thư mục `/Applications`, hoặc lúc mới cài đặt GõKey lần đầu, thì sẽ xảy ra hiện tượng bộ gõ không hoạt động, không bắt được phím tắt. Chúng ta cần cấp lại quyền Accessibility cho `Gõ Key.app`. Các bạn có thể làm theo các bước sau đây.
 
 **Bước 0:** Đầu tiên, bạn cần thoát app GõKey nếu nó đang chạy, bằng tổ hợp phím <kbd>⌘ Cmd</kbd> <kbd>Q</kbd>
